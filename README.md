@@ -22,6 +22,12 @@ React 18, JavaScript, CSS Grid and Create React App.
 
 [GitHub Pages demo](https://serkan1s.github.io/minefield-game/) — available once GitHub Pages deployment completes.
 
+## Screenshots
+
+![Difficulty selection](screenshots/home.png)
+
+![Game board](screenshots/game.png)
+
 ## Run locally
 
 ```bash
